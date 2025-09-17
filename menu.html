@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>قائمة الطعام - لقمة هنية</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="navbar container">
+            <a href="index.html" class="logo">لقمة هنية</a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="menu.html" class="active">القائمة</a></li>
+                <li><a href="contact.html">اتصل بنا</a></li>
+            </ul>
+            <button class="nav-toggle" id="nav-toggle"><i class="fas fa-bars"></i></button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="menu-page" class="container">
+            <h2 class="section-title animate-on-scroll fade-in-up">قائمتنا الشهية</h2>
+
+            <!-- Filter Buttons -->
+            <div id="menu-filters" class="animate-on-scroll fade-in-up" style="animation-delay: 0.2s;">
+                <button class="filter-btn active" data-filter="all">الكل</button>
+                <button class="filter-btn" data-filter="burger">البرجر</button>
+                <button class="filter-btn" data-filter="sandwiches">الساندويتشات</button>
+                <button class="filter-btn" data-filter="grills">المشاوي</button>
+                <button class="filter-btn" data-filter="koshary">الوافل</button>
+                <button class="filter-btn" data-filter="mahshi">الكريب</button>
+                <button class="filter-btn" data-filter="kebab">الكباب</button>
+            </div>
+
+            <!-- Menu Grid -->
+            <div id="menu-grid">
+                <!-- Note for image upload: Replace placeholder URLs with your actual image URLs. -->
+
+                <!-- البرجر -->
+                <div class="menu-card animate-on-scroll fade-in-up" data-category="burger">
+                    <img src="https://i.postimg.cc/7hmpgyrc/Italian-Food-Mexican-Food-Thai-Recipes.jpg" alt="برجر">
+                    <div class="menu-card-content">
+                        <h3>برجر كلاسيك</h3><p class="price">75 جنيه</p>
+                        <div class="menu-card-actions"><input type="number" value="1" min="1"><button class="btn add-to-cart-btn">أضف للسلة</button></div>
+                    </div>
+                </div>
+                <div class="menu-card animate-on-scroll fade-in-up" data-category="burger">
+                    <img src="https://i.postimg.cc/WpXKYjxY/5f93316b-d1e4-476e-bc4e-b9034421b9ad.jpg" alt="برجر">
+                    <div class="menu-card-content">
+                        <h3>برجر مخصوص</h3><p class="price">90 جنيه</p>
+                        <div class="menu-card-actions"><input type="number" value="1" min="1"><button class="btn add-to-cart-btn">أضف للسلة</button></div>
+                    </div>
+                </div>
+                <div class="menu-card animate-on-scroll fade-in-up" data-category="burger">
+                    <img src="https://i.postimg.cc/FHjVqV7F/The-Ultimate-Double-Cheeseburger-Nicky-s-Kitchen.jpg" alt="برجر">
+                    <div class="menu-card-content">
+                        <h3>دبل برجر</h3><p class="price">125 جنيه</p>
+                        <div class="menu-card-actions"><input type="number" value="1" min="1"><button class="btn add-to-cart-btn">أضف للسلة</button></div>
+                    </div>
+                </div>
+
+                <!-- الساندويتشات -->
+                <div class="menu-card animate-on-scroll fade-in-up" data-category="sandwiches">
+                    <img src="https://i.postimg.cc/vBQh5qLx/Fried-kebab-shawarma-sandwich-Premium-AI-generated-image.jpg" alt="ساندويتش">
+                    <div class="menu-card-content">
+                        <h3>ساندويتش كباب</h3><p class="price">M: 25 / L: 35 جنيه</p>
+                        <div class="menu-card-actions"><input type="number" value="1" min="1"><button class="btn add-to-cart-btn">أضف للسلة</button></div>
+                    </div>
+                </div>
+                <div class="menu-card animate-on-scroll fade-in-up" data-category="sandwiches">
+                    <img src="https://i.postimg.cc/MpmdXJ1J/af1afa8d-f7fa-448c-85b2-bb28109c9575.jpg" alt="ساندويتش">
+                    <div class="menu-card-content">
+                        <h3>ساندويتش شاورما</h3><p class="price">M: 50 / L: 70 جنيه</p>
+                        <div class="menu-card-actions"><input type="number" value="1" min="1"><button class="btn add-to-cart-btn">أضف للسلة</button></div>
+                    </div>
+                </div>
+
+                <!-- المشاوي -->
+                <div class="menu-card animate-on-scroll fade-in-up" data-category="grills">
+                    <img src="https://i.postimg.cc/qBctPBrr/Spiced-Beef-Kofta-with-Yogurt-Sauce.jpg" alt="مشاوي">
+                    <div class="menu-card-content">
+                        <h3>طبق كفتة</h3><p class="price">110 جنيه</p>
+                        <div class="menu-card-actions"><input type="number" value="1" min="1"><button class="btn add-to-cart-btn">أضف للسلة</button></div>
+                    </div>
+                </div>
+                <div class="menu-card animate-on-scroll fade-in-up" data-category="grills">
+                    <img src="https://i.postimg.cc/DZ6TcM99/157-Full-Mix-Grill.jpg" alt="مشاوي">
+                    <div class="menu-card-content">
+                        <h3>ميكس جريل</h3><p class="price">150 جنيه</p>
+                        <div class="menu-card-actions"><input type="number" value="1" min="1"><button class="btn add-to-cart-btn">أضف للسلة</button></div>
+                    </div>
+                </div>
+
+                <!-- الكشري -->
+                <div class="menu-card animate-on-scroll fade-in-up" data-category="koshary">
+                    <img src="https://i.postimg.cc/kXrn7f09/waffle.jpg" alt="وافل نوتيلا">
+                    <div class="menu-card-content">
+                        <h3>وافل نوتيلا</h3><p class="price">75 جنيه</p>
+                        <div class="menu-card-actions"><input type="number" value="1" min="1"><button class="btn add-to-cart-btn">أضف للسلة</button></div>
+                    </div>
+                </div>
+                <div class="menu-card animate-on-scroll fade-in-up" data-category="koshary">
+                    <img src="https://i.postimg.cc/mDR5d1qv/EASY-Belgian-Waffles-Recipe-Lauren-s-Latest.jpg" alt="وافل فروالة">
+                    <div class="menu-card-content">
+                        <h3>وافل فراولة</h3><p class="price">150 جنيه</p>
+                        <div class="menu-card-actions"><input type="number" value="1" min="1"><button class="btn add-to-cart-btn">أضف للسلة</button></div>
+                    </div>
+                </div>
+                <div class="menu-card animate-on-scroll fade-in-up" data-category="koshary">
+                    <img src="https://i.postimg.cc/7L1HR7sD/Biscoff-Waffles.jpg" alt="وافل لوتس">
+                    <div class="menu-card-content">
+                        <h3>وافل لوتس</h3><p class="price">300 جنيه</p>
+                        <div class="menu-card-actions"><input type="number" value="1" min="1"><button class="btn add-to-cart-btn">أضف للسلة</button></div>
+                    </div>
+                </div>
+
+                <!-- المحاشي -->
+                <div class="menu-card animate-on-scroll fade-in-up" data-category="mahshi">
+                    <img src="https://i.postimg.cc/288F075d/44dc4a50-d0fa-452d-b414-f141f2ca7fc9.jpg" alt="محاشي">
+                    <div class="menu-card-content">
+                        <h3>الكريب</h3><p class="price">75 جنيه</p>
+                        <div class="menu-card-actions"><input type="number" value="1" min="1"><button class="btn add-to-cart-btn">أضف للسلة</button></div>
+                    </div>
+                </div>
+
+                <!-- الكباب -->
+                <div class="menu-card animate-on-scroll fade-in-up" data-category="kebab">
+                    <img src="https://i.postimg.cc/JnrnmZMW/maxresdefault.jpg" alt="كباب">
+                    <div class="menu-card-content">
+                        <h3>فتة كباب حلة</h3><p class="price">180 جنيه</p>
+                        <div class="menu-card-actions"><input type="number" value="1" min="1"><button class="btn add-to-cart-btn">أضف للسلة</button></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col"><h4>لقمة هنية</h4><p>وجهتك الأولى للطعم المصري الأصيل.</p></div>
+            <div class="footer-col"><h4>اتصل بنا</h4><p>01005777017</p></div>
+            <div class="footer-col"><h4>عنواننا</h4><p> مينا القمح بجوار كوبري البطل امام كازيون / الشرقية</p></div>
+            <div class="footer-col"><h4>تابعنا</h4><div class="footer-social"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-instagram"></i></a></div></div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

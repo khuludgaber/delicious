@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اتصل بنا - لقمة هنية</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="navbar container">
+            <a href="index.html" class="logo">لقمة هنية</a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="menu.html">القائمة</a></li>
+                <li><a href="contact.html" class="active">اتصل بنا</a></li>
+            </ul>
+            <button class="nav-toggle" id="nav-toggle"><i class="fas fa-bars"></i></button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="contact-page" class="container">
+            <h2 class="section-title animate-on-scroll fade-in-up">يسعدنا تواصلكم معنا</h2>
+            
+            <div class="contact-grid-pro">
+                <!-- Contact Info Card -->
+                <div class="contact-card animate-on-scroll fade-in-right">
+                    <h3><i class="fas fa-phone-alt"></i>اتصل بنا</h3>
+                    <a href="tel:01005777017">01005777017</a>
+                    <a href="tel:01080888104">01080888104</a>
+                    <a href="tel:01277718672">01277718672</a>
+
+                    <h3 style="margin-top: 2rem;"><i class="fas fa-map-marker-alt"></i>زورونا</h3>
+                    <p>منيا القمح، ميت يزيد، مركز منيا القمح، محافظة الشرقية</p>
+
+                    <h3 style="margin-top: 2rem;"><i class="fas fa-clock"></i>ساعات العمل</h3>
+                    <p>كل يوم من 10:00 صباحًا - 12:00 منتصف الليل</p>
+                </div>
+
+                <!-- Contact Form Card -->
+                <div class="contact-card animate-on-scroll fade-in-left" style="grid-column: span 2;">
+                    <h3><i class="fas fa-paper-plane"></i>أرسل لنا رسالة</h3>
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="name">الاسم</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">البريد الإلكتروني</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">الرسالة</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn">إرسال</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Google Map -->
+            <div class="map-container animate-on-scroll fade-in-up">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3453.132551941352!2d31.3459772!3d30.5130542!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14f7e6a56e0bc271%3A0x5ab6494023b63bd4!2z2YXYs9iq2LTZgdiMINin2YTYpdmD2YjZitmGINmF2K_ZgtmEINin2YTYpdmD2YjZitmGINmF2K_ZgtmE!5e0!3m2!1sar!2seg!4v1678886655555!5m2!1sar!2seg" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col"><h4>لقمة هنية</h4><p>وجهتك الأولى للطعم المصري الأصيل.</p></div>
+            <div class="footer-col"><h4>اتصل بنا</h4><p>01005777017</p></div>
+            <div class="footer-col"><h4>عنواننا</h4><p>منيا القمح، ميت يزيد، مركز منيا القمح، محافظة الشرقية</p></div>
+            <div class="footer-col"><h4>تابعنا</h4><div class="footer-social"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-instagram"></i></a></div></div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
